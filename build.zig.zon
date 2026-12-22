@@ -1,38 +1,38 @@
 .{
     .name = .impeller_sdk,
-    .version = "0.2.5",
+    .version = "0.2.6",
     .fingerprint = 0xbb826b179954984d,
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         // BEGIN GENERATED IMPELLER SDK DEPS
         .impeller_sdk_macos_arm64 = .{
-            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-95122026/impeller-sdk-macos-arm64.tar.gz",
-            .hash = "impeller_sdk_macos_arm64-0.2.5-K2WWRyYahgDl99C6zySQzYZV3rNCmU7J7050Ndr4No8E",
+            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-9cd60c20/impeller-sdk-macos-arm64.tar.gz",
+            .hash = "impeller_sdk_macos_arm64-0.2.6-6gKwKCYahgAK4ttWaDP0QIepu7uUJtJGZnRTzKAxu2kl",
             .lazy = true,
         },
         .impeller_sdk_macos_x64 = .{
-            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-95122026/impeller-sdk-macos-x64.tar.gz",
-            .hash = "impeller_sdk_macos_x64-0.2.5-PmMBm-zdhgAKHlYCp4n5kdZebRyHyeS463ogJxDRVaE6",
+            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-9cd60c20/impeller-sdk-macos-x64.tar.gz",
+            .hash = "impeller_sdk_macos_x64-0.2.6-pl5gg-zdhgC1o4x48jYI32hQ8VwiR0tqLLv5y2qVgm2_",
             .lazy = true,
         },
         .impeller_sdk_linux_arm64 = .{
-            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-95122026/impeller-sdk-linux-arm64.tar.gz",
-            .hash = "impeller_sdk_linux_arm64-0.2.5-nG-nYw79gQAlYnAPZYEEsBTQG72dVDHJlu6AMBjFrTeU",
+            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-9cd60c20/impeller-sdk-linux-arm64.tar.gz",
+            .hash = "impeller_sdk_linux_arm64-0.2.6-3ViOKw79gQAhON6et3sqDXpf2Ew5wP3YF6CwUgBVS21H",
             .lazy = true,
         },
         .impeller_sdk_linux_x64 = .{
-            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-95122026/impeller-sdk-linux-x64.tar.gz",
-            .hash = "impeller_sdk_linux_x64-0.2.5-Sf0GG_TIiACR7aMMRMbwEdkf08k7qzysMP-Q6B3MX140",
+            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-9cd60c20/impeller-sdk-linux-x64.tar.gz",
+            .hash = "impeller_sdk_linux_x64-0.2.6-D3y8qPTIiADxVFtWoiHCbRGNJnCmDDmRiP7NSiOu30Ki",
             .lazy = true,
         },
         .impeller_sdk_windows_arm64 = .{
-            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-95122026/impeller-sdk-windows-arm64.tar.gz",
-            .hash = "impeller_sdk_windows_arm64-0.2.5-ZYs1w-97awCgw2LepEDsT77Xkczb8D_y4u2JaL_d8uQH",
+            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-9cd60c20/impeller-sdk-windows-arm64.tar.gz",
+            .hash = "impeller_sdk_windows_arm64-0.2.6-SeO74O97awASaCBx4_zwPGoRnK3RfBityYxH5SNX0LH_",
             .lazy = true,
         },
         .impeller_sdk_windows_x64 = .{
-            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-95122026/impeller-sdk-windows-x64.tar.gz",
-            .hash = "impeller_sdk_windows_x64-0.2.5-bE1UjO3xawAtfU4JqfULojfdpk8XWtKqhtB2csRv6rxS",
+            .url = "https://github.com/impeller-interop/impeller-sdk/releases/download/stable-sdk-9cd60c20/impeller-sdk-windows-x64.tar.gz",
+            .hash = "impeller_sdk_windows_x64-0.2.6-fxvS_-3xawCIFlzzxfBi-_tEV7YAm7ssl4LcQ6_o0Yg-",
             .lazy = true,
         },
         // END GENERATED IMPELLER SDK DEPS
